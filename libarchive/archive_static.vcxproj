@@ -119,6 +119,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="$(ProjectDir)\source\libarchive\archive_acl.c" />
+    <ClCompile Include="$(ProjectDir)\source\libarchive\archive_crc32.c" />
     <ClInclude Include="$(ProjectDir)\source\libarchive\archive_acl_private.h" />
     <ClCompile Include="$(ProjectDir)\source\libarchive\archive_check_magic.c" />
     <ClCompile Include="$(ProjectDir)\source\libarchive\archive_cmdline.c" />

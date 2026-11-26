@@ -389,6 +389,7 @@ typedef uint64_t uintmax_t;
 
 /* Define to 1 if you have the <bcrypt.h> header file. */
 #define HAVE_BCRYPT_H 1
+#define ARCHIVE_CRYPTO_WIN 1
 
 /* Define to 1 if you have the <bsdxml.h> header file. */
 /* #undef HAVE_BSDXML_H */
